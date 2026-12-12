@@ -1,0 +1,204 @@
+- year: 2026
+  venue: Technical report
+  url: https://arxiv.org/abs/2609.14005
+  title: StepAudio 3 Realtime Technical Report
+  authors: Bin Lin, Bo Zhao, Boyang Zhang, …, Jun Chen, et al.
+  selected: true
+- year: 2026
+  venue: Technical report
+  url: https://arxiv.org/abs/2609.12945
+  title: StepAudio 3 Gen Technical Report
+  authors: Bin Lin, Bo Zhao, Bo Wang, …, Jun Chen, et al.
+  selected: false
+- year: 2026
+  venue: Interspeech
+  url: https://doi.org/10.21437/interspeech.2026-256
+  title: 'Step-Audio-R1: Why Audio LLMs Fail at Reasoning — The Trap of Textual Surrogates'
+  authors: Yuxin Zhang, Daijiao Liu, Haoyang Zhang, …, Jun Chen, et al.
+  selected: true
+- year: 2026
+  venue: arXiv
+  url: https://arxiv.org/abs/2605.20755
+  title: 'DuplexSLA: A Full-Duplex Spoken Language Model with Synchronized Speech, Language, and Action'
+  authors: Haoyang Zhang, Jun Chen, Donghang Wu, Yuxin Li, Yuxin Zhang, et al.
+  selected: true
+- year: 2026
+  venue: Technical report
+  url: https://arxiv.org/abs/2605.23463
+  title: StepAudio 2.5 Technical Report
+  authors: Bin Lin, Bo Zhao, Boyong Wu, …, Jun Chen, et al.
+  selected: false
+- year: 2026
+  venue: Technical report
+  url: https://arxiv.org/abs/2604.25719
+  title: Step-Audio-R1.5 Technical Report
+  authors: Yuxin Zhang, Xiangyu Tony Zhang, Daijiao Liu, Fei Tian, Yayue Deng, Jun Chen, et al.
+  selected: false
+- year: 2025
+  venue: Technical report
+  url: https://arxiv.org/abs/2511.15848
+  title: Step-Audio-R1 Technical Report
+  authors: Fei Tian, Xiangyu Tony Zhang, Yuxin Zhang, …, Jun Chen, et al.
+  selected: true
+- year: 2025
+  venue: arXiv
+  url: https://arxiv.org/abs/2510.09592
+  title: 'Mind-Paced Speaking: A Dual-Brain Approach to Real-Time Reasoning in Spoken Language Models'
+  authors: Donghang Wu, Haoyang Zhang, Jun Chen, et al.
+  selected: true
+- year: 2025
+  venue: arXiv
+  url: https://arxiv.org/abs/2510.10687
+  title: 'LSZone: A Lightweight Spatial Information Modeling Architecture for Real-time In-car Multi-zone Speech Separation'
+  authors: Jun Chen, Shichao Hu, Jiuxin Lin, Wenjie Li, Zihan Zhang, et al.
+  selected: true
+- year: 2025
+  venue: ACL
+  url: https://doi.org/10.18653/v1/2025.acl-long.651
+  title: 'LLaSE-G1: Incentivizing Generalization Capability for LLaMA-based Speech Enhancement'
+  authors: Boyi Kang, Xinfa Zhu, Zihan Zhang, …, Jun Chen, et al.
+  selected: false
+- year: 2025
+  venue: Interspeech
+  url: https://arxiv.org/abs/2505.19476
+  title: 'FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching'
+  authors: Ziqian Wang, Zikai Liu, Xinfa Zhu, Yike Zhu, Mingshuai Liu, Jun Chen, et al.
+  selected: false
+- year: 2025
+  venue: Interspeech
+  url: https://doi.org/10.21437/interspeech.2025-98
+  title: Robust Personal Voice Activity Detection for Mitigating Domain Mismatch and False Acceptance Scenarios
+  authors: Yuke Lin, Jun Chen, Wenjie Li, Longshuai Xiao, Chao Weng
+  selected: false
+- year: 2024
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp48485.2024.10448249
+  title: 'Multi-View MidiVAE: Fusing Track- and Bar-View Representations for Long Multi-Track Symbolic Music Generation'
+  authors: Zhiwei Lin, Jun Chen, Boshi Tang, Binzhu Sha, Jing Yang, Yaolong Ju, Fan Fan, Shiyin Kang, Zhiyong Wu, Helen Meng
+  selected: true
+- year: 2024
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp48485.2024.10446651
+  title: 'SCNet: Sparse Compression Network for Music Source Separation'
+  authors: Weinan Tong, Jiaxu Zhu, Jun Chen, Shiyin Kang, Tao Jiang, Yang Li, Zhiyong Wu, Helen Meng
+  selected: true
+- year: 2024
+  venue: ICME
+  url: https://doi.org/10.1109/icme57554.2024.10687830
+  title: Controllable Text-to-Audio Generation with Training-Free Temporal Guidance Diffusion
+  authors: Tianjiao Du, Jun Chen, Jiasheng Lu, Qinmei Xu, Huan Liao, Yupeng Chen, Zhiyong Wu
+  selected: false
+- year: 2024
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp48485.2024.10446643
+  title: Generating Stereophonic Music with Single-Stage Language Models
+  authors: Xingda Li, Fan Zhuo, Dan Luo, Jun Chen, Shiyin Kang, Zhiyong Wu, Tao Jiang, Yang Li, Han Fang, Yahui Zhou
+  selected: false
+- year: 2024
+  venue: ISCSLP
+  url: https://doi.org/10.1109/iscslp63861.2024.10800681
+  title: The Codec Language Model-Based Zero-Shot Spontaneous Style TTS System for CoVoC Challenge 2024
+  authors: Shuoyi Zhou, Yixuan Zhou, Weiqing Li, Jun Chen, Runchuan Ye, Weihao Wu, Zijian Lin, Shun Lei, Zhiyong Wu
+  selected: false
+- year: 2024
+  venue: AAAI
+  url: https://doi.org/10.1609/aaai.v38i14.29450
+  title: 'SimCalib: Graph Neural Network Calibration Based on Similarity between Nodes'
+  authors: Boshi Tang, Zhiyong Wu, Xixin Wu, Qiaochu Huang, Jun Chen, Shun Lei, Helen Meng
+  selected: false
+- year: 2024
+  venue: AAAI
+  url: https://doi.org/10.1609/aaai.v38i1.27783
+  title: Explore 3D Dance Generation via Reward Model from Automatically-Ranked Demonstrations
+  authors: Zilin Wang, Haolin Zhuang, Lu Li, Yinmin Zhang, Junjie Zhong, Jun Chen, Yu Yang, Boshi Tang, Zhiyong Wu
+  selected: false
+- year: 2023
+  venue: Interspeech
+  url: https://www.isca-archive.org/interspeech_2023/chen23k_interspeech.html
+  title: 'MC-SpEx: Towards Effective Speaker Extraction with Multi-Scale Interfusion and Conditional Speaker Modulation'
+  authors: Jun Chen, Wei Rao, Zilin Wang, Jiuxin Lin, Yukai Ju, Shulin He, Yannan Wang, Zhiyong Wu
+  selected: true
+- year: 2023
+  venue: ICASSP
+  url: https://arxiv.org/abs/2305.05599
+  title: 'Inter-SubNet: Speech Enhancement with Subband Interaction'
+  authors: Jun Chen, Wei Rao, Zilin Wang, Jiuxin Lin, Zhiyong Wu, Yannan Wang, Shidong Shang, Helen Meng
+  selected: true
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp49357.2023.10095557
+  title: 'Gesper: A Unified Framework for General Speech Restoration'
+  authors: Jun Chen, Yupeng Shi, Wenzhe Liu, Wei Rao, Shulin He, Andong Li, Yannan Wang, Zhiyong Wu, Shidong Shang, Chengshi Zheng
+  selected: true
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp49357.2023.10096838
+  title: 'TEA-PSE 3.0: Tencent-Ethereal-Audio-Lab Personalized Speech Enhancement System for ICASSP 2023 DNS Challenge'
+  authors: Yukai Ju, Jun Chen, Shimin Zhang, Shulin He, Wei Rao, Weixin Zhu, Yannan Wang, Tao Yu, Shidong Shang
+  selected: false
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp49357.2023.10094306
+  title: 'AV-SepFormer: Cross-Attention SepFormer for Audio-Visual Target Speaker Extraction'
+  authors: Jiuxin Lin, Xinyu Cai, Heinrich Dinkel, Jun Chen, Zhiyong Yan, Yongqing Wang, Junbo Zhang, Zhiyong Wu, Yujun Wang, Helen Meng
+  selected: false
+- year: 2023
+  venue: Interspeech
+  url: https://www.isca-archive.org/interspeech_2023/liu23q_interspeech.html
+  title: 'Gesper: A Restoration-Enhancement Framework for General Speech Reconstruction'
+  authors: Wenzhe Liu, Yupeng Shi, Jun Chen, Wei Rao, Shulin He, Andong Li, Yannan Wang, Zhiyong Wu
+  selected: false
+- year: 2023
+  venue: Interspeech
+  url: https://doi.org/10.21437/interspeech.2023-218
+  title: 'Focus on the Sound around You: Monaural Target Speaker Extraction via Distance and Speaker Information'
+  authors: Jiuxin Lin, Peng Wang, Heinrich Dinkel, Jun Chen, Zhiyong Wu, Zhiyong Yan, Yongqing Wang, Junbo Zhang, Yujun Wang
+  selected: false
+- year: 2023
+  venue: ASRU
+  url: https://doi.org/10.1109/asru57964.2023.10389702
+  title: 'CrossSinger: A Cross-Lingual Multi-Singer High-Fidelity Singing Voice Synthesizer Trained on Monolingual Singers'
+  authors: Xintong Wang, Chang Zeng, Jun Chen, Chunhui Wang
+  selected: false
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp49357.2023.10096178
+  title: Speech Enhancement with Intelligent Neural Homomorphic Synthesis
+  authors: Shulin He, Wei Rao, Jinjiang Liu, Jun Chen, Yukai Ju, Xueliang Zhang, Yannan Wang, Shidong Shang
+  selected: false
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/icassp49357.2023.10096785
+  title: 'TFCNet: Time-Frequency Domain Corrector for Speech Separation'
+  authors: Weinan Tong, Jiaxu Zhu, Jun Chen, Zhiyong Wu, Shiyin Kang, Helen Meng
+  selected: false
+- year: 2023
+  venue: ICASSP
+  url: https://doi.org/10.1109/ICASSP49357.2023.10094786
+  title: A Synthetic Corpus Generation Method for Neural Vocoder Training
+  authors: Zilin Wang, Peng Liu, Jun Chen, Sipan Li, Jinfeng Bai, Gang He, Zhiyong Wu, Helen Meng
+  selected: false
+- year: 2023
+  venue: Multimodal and Responsible Affective Computing Workshop
+  url: https://doi.org/10.1145/3607865.3613181
+  title: First-order Multi-label Learning with Cross-modal Interactions for Multimodal Emotion Recognition
+  authors: Yunrui Cai, Jingran Xie, Boshi Tang, Yuanyuan Wang, Jun Chen, Haiwei Xue, Zhiyong Wu
+  selected: false
+- year: 2022
+  venue: ICASSP
+  url: https://arxiv.org/abs/2203.12188
+  title: 'FullSubNet+: Channel Attention FullSubNet with Complex Spectrograms for Speech Enhancement'
+  authors: Jun Chen, Zilin Wang, Deyi Tuo, Zhiyong Wu, Shiyin Kang, Helen Meng
+  selected: true
+- year: 2022
+  venue: Interspeech
+  url: https://www.isca-archive.org/interspeech_2022/chen22k_interspeech.html
+  title: Speech Enhancement with Fullband-Subband Cross-Attention Network
+  authors: Jun Chen, Wei Rao, Zilin Wang, Zhiyong Wu, Yannan Wang, Tao Yu, Shidong Shang, Helen Meng
+  selected: true
+- year: 2022
+  venue: arXiv
+  url: https://arxiv.org/abs/2210.12740
+  title: 'HiFi-WaveGAN: Generative Adversarial Network with Auxiliary Spectrogram-Phase Loss for High-Fidelity Singing Voice Generation'
+  authors: Chunhui Wang, Chang Zeng, Jun Chen, Xing He
+  selected: false

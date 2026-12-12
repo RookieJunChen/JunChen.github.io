@@ -1,9 +1,8 @@
 ---
-layout: archive
-title: "Jun Chen's Blogs"
+layout: profile
+title: Blog
 permalink: /B_pages/
-author_profile: true
-redirect_from:
-  - /resume
 ---
-You can find my blogs on [My CSDN Blogs](https://blog.csdn.net/junbaba_?spm=1010.2135.3001.5113)
+
+<p>My blog posts are available in Chinese on CSDN.</p>
+<p><a href="https://blog.csdn.net/junbaba_">Read my posts on CSDN ↗</a></p>

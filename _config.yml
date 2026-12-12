@@ -6,11 +6,11 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-locale                   : "Shenzhen, China"
-title                    : "Jun Chen / Master Student"
+locale                   : "en-US"
+title                    : "Jun Chen / Speech AI"
 title_separator          : "-"
 name                     : &name "Jun Chen"
-description              : &description "Personal homepage"
+description              : &description "Jun Chen, Speech AI Researcher at StepFun. Voice agents for real-time interaction, full-duplex dialogue, audio reasoning, and streaming speech recognition."
 url                      : https://RookieJunChen.github.io/JunChen.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://RookieJunChen.github.io/JunChen.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Jun Chen"
   avatar           : "junchen.jpg"
-  bio              : "Master student of Tsinghua University"
-  location         : "Shenzhen, China"
+  bio              : "Speech AI Researcher at StepFun"
+  location         :
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=ViMr_O0AAAAJ&hl=zh-CN"
-  email            : "y-chen21@mails.tsinghua.edu.cn"
+  email            : "chenjunfromhit@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

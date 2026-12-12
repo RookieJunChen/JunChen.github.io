@@ -1,0 +1,76 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.name | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+  <link rel="icon" href="{{ site.url }}{{ site.baseurl }}/favicon.ico">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/assets/css/profile.css">
+</head>
+<body>
+{% assign root = site.url | append: site.baseurl %}
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="frame">
+    <a class="brand" href="{{ root }}/">
+      <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true" fill="none" stroke-width="3.5" stroke-linecap="round">
+        <path stroke="#087b73" d="M2 14v4m6-9v14M14 3v26"/><path stroke="#3071b3" d="M20 11v10m6-15v20m6-13v6"/>
+      </svg>
+      {{ site.name }}
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ root }}/"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+      {% for item in site.data.navigation.main %}
+      <a href="{{ root }}{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+{% if page.intro %}
+<main id="main" class="home">
+  <div class="hero">
+    <div class="frame bio">
+      <div class="intro">
+        <h1>{{ site.author.name }}</h1>
+        <p class="role">Speech AI Researcher at <a href="https://www.stepfun.com/">StepFun</a></p>
+        <p class="summary">{{ page.intro | escape | replace: 'full-duplex', '<span class="term">full-duplex</span>' }}</p>
+        <div class="contacts">
+      <a href="mailto:{{ site.author.email }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+      <a href="https://github.com/{{ site.author.github }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-3c0-1 .2-1.6.7-2.1C6 15.4 4 14 4 10c0-1.2.4-2.4 1.5-3.4-.3-1-.4-2.1.2-3.6 1.5.1 2.7.7 3.8 1.4a13 13 0 0 1 5 0c1.1-.7 2.3-1.3 3.8-1.4.6 1.5.5 2.6.2 3.6C19.6 7.6 20 8.8 20 10c0 4-2 5.4-5.7 5.9.5.5.7 1.1.7 2.1v3M9 19c-4 1-4-2-6-2.5"/></svg>GitHub</a>
+      <a href="{{ site.author.googlescholar | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>Google Scholar</a>
+    </div>
+
+      </div>
+      <div class="portrait-wrap"><img class="portrait" src="{{ root }}/images/{{ site.author.avatar }}" alt="Jun Chen"></div>
+    </div>
+  </div>
+  {{ content }}
+</main>
+{% else %}
+<div class="frame columns">
+  <aside aria-label="Author">
+    <img class="portrait" src="{{ root }}/images/{{ site.author.avatar }}" alt="Jun Chen">
+    <div class="identity">
+      <strong>{{ site.author.name }}</strong>
+      <span>Speech AI Researcher</span>
+      <a href="https://www.stepfun.com/">StepFun</a>
+    </div>
+    <div class="contacts">
+      <a href="mailto:{{ site.author.email }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+      <a href="https://github.com/{{ site.author.github }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-3c0-1 .2-1.6.7-2.1C6 15.4 4 14 4 10c0-1.2.4-2.4 1.5-3.4-.3-1-.4-2.1.2-3.6 1.5.1 2.7.7 3.8 1.4a13 13 0 0 1 5 0c1.1-.7 2.3-1.3 3.8-1.4.6 1.5.5 2.6.2 3.6C19.6 7.6 20 8.8 20 10c0 4-2 5.4-5.7 5.9.5.5.7 1.1.7 2.1v3M9 19c-4 1-4-2-6-2.5"/></svg>GitHub</a>
+      <a href="{{ site.author.googlescholar | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>Google Scholar</a>
+    </div>
+  </aside>
+  <main id="main">
+    <div class="heading"><h1>{{ page.title }}</h1><span class="wave" aria-hidden="true"></span></div>
+    {{ content }}
+  </main>
+</div>
+{% endif %}
+<footer class="frame"><span>© {{ site.time | date: '%Y' }} {{ site.name }}</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

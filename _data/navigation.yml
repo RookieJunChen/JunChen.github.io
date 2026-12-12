@@ -1,6 +1,6 @@
 # main links links
 main:
-  - title: "Experiences"
+  - title: "Experience"
     url: /experiences/
 
   - title: "Publications"
@@ -9,5 +9,5 @@ main:
   - title: "Awards"
     url: /awards/
 
-  - title: "Blogs"
+  - title: "Blog"
     url: /B_pages/

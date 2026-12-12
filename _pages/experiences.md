@@ -1,31 +1,41 @@
 ---
-layout: archive
-title: "Experiences"
+layout: profile
+title: Experience
 permalink: /experiences/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
-- **Tencent Ethereal Audio Lab**
-  - Machine Learning Intern	2021.12 - 2023.03
-  - Supervised by [Wei Rao](https://scholar.google.com/citations?hl=zh-CN&user=peTocw8AAAAJ).
-  - Research about Speech Enhancement and Speaker Extraction:
-    - Participated in the DNS Challenge ICASSP 2023 and won the **1st** place in Tracks 1 & 2.
-    - Participated in the Speech Signal Improvement Challenge ICASSP 2023 and won the **1st** place in Tracks 1 & 2.
-    - One paper accepted by InterSpeech 2022.
-    - Two paper accepted by ICASSP 2023.
-    - One paper submitted to InterSpeech 2023.
+<h2>Industry</h2>
+<div class="entry">
+  <h3>StepFun <span>Aug 2025 – Present</span></h3>
+  <b>Speech AI Researcher</b>
+  <p>I develop voice agents for real-time interaction. My recent work includes <a href="https://arxiv.org/abs/2605.20755">DuplexSLA</a> and <a href="https://arxiv.org/abs/2510.09592">Mind-Paced Speaking</a>.</p>
+</div>
+<div class="entry">
+  <h3>Huawei <span>Mar 2024 – Aug 2025</span></h3>
+  <b>AI Algorithm Engineer</b>
+  <p>I worked on separating voices in cars, recognizing speech from multiple speakers and detecting when to respond in a conversation.</p>
+</div>
 
-- **Huya**
-  - Speech Algorithm Intern	2021.04 - 2021.12
-  - Supervised by [Shiyin Kang](https://scholar.google.com/citations?user=mnCHk8EAAAAJ&hl=zh-CN).
-  - Research about Text-to-Speech and Speech Enhancement:
-    - Controllable TTS using autoregressive flow algorithm.
-    - One paper accepted by ICASSP 2022.
-
-- **Microsoft Research Asia**
-
-  - Research Intern	2020.12 - 2021.03
-
-  - Research about Protein-related Pretraining and Protein Structure Prediction.
+<h2>Internships</h2>
+<div class="entry">
+  <h3>Kunlun Tech · MusicX Lab <span>Apr 2023 – Oct 2023</span></h3>
+  <b>Algorithm Intern</b>
+  <p>I worked on audio codecs, sound generation and models that generate multi-instrument music.</p>
+</div>
+<div class="entry">
+  <h3>Tencent Ethereal Audio Lab <span>Dec 2021 – Mar 2023</span></h3>
+  <b>Machine Learning Intern</b>
+  <p>I studied speech restoration, noise suppression and target speaker extraction with <a href="https://scholar.google.com/citations?user=peTocw8AAAAJ">Wei Rao</a>. Our team won both tracks of the DNS and SSI challenges at ICASSP 2023.</p>
+</div>
+<div class="entry">
+  <h3>Huya <span>Apr 2021 – Dec 2021</span></h3>
+  <b>Speech Algorithm Intern</b>
+  <p>I worked on controllable text-to-speech and speech enhancement with <a href="https://scholar.google.com/citations?user=mnCHk8EAAAAJ">Shiyin Kang</a>.</p>
+</div>
+<div class="entry">
+  <h3>Microsoft Research Asia <span>Dec 2020 – Mar 2021</span></h3>
+  <b>Research Intern</b>
+  <p>I studied representation learning for protein sequences in the Machine Learning Group.</p>
+</div>
