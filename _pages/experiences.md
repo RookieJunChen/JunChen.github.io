@@ -10,7 +10,7 @@ redirect_from:
 <div class="entry">
   <h3>StepFun <span>Aug 2025 – Present</span></h3>
   <b>Speech AI Researcher</b>
-  <p>I develop voice agents for real-time interaction. My recent work includes <a href="https://arxiv.org/abs/2605.20755">DuplexSLA</a> and <a href="https://arxiv.org/abs/2510.09592">Mind-Paced Speaking</a>.</p>
+  <p>At StepFun, I work on <strong>real-time voice agents</strong>, focusing on full-duplex dialogue, audio reasoning, and streaming speech recognition. My recent work includes <a href="https://arxiv.org/abs/2605.20755">DuplexSLA</a> and <a href="https://arxiv.org/abs/2510.09592">Mind-Paced Speaking</a>.</p>
 </div>
 <div class="entry">
   <h3>Huawei <span>Mar 2024 – Aug 2025</span></h3>

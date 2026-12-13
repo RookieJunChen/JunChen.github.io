@@ -2,7 +2,7 @@
 layout: profile
 permalink: /
 title: About
-intro: I develop voice agents for real-time interaction. My research focuses on full-duplex dialogue, audio reasoning, and streaming speech recognition.
+intro: At StepFun, I work on real-time voice agents, focusing on full-duplex dialogue, audio reasoning, and streaming speech recognition.
 redirect_from:
   - /about/
   - /about.html
